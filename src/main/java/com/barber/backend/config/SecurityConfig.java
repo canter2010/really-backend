@@ -62,8 +62,7 @@ public class SecurityConfig {
 
         configuration.setAllowedOrigins(List.of(
             "https://localhost:5173",
-            "http://localhost:3000",
-            "*"
+            "http://localhost:3000"
         ));
 
         configuration.setAllowedMethods(List.of(
